@@ -1,0 +1,3 @@
+Welcome to the DjangoCourse wiki!
+Khóa học Django là một lựa chọn tuyệt vời cho những ai muốn nắm vững kỹ năng phát triển web với Python. Django là một framework mạnh mẽ và phổ biến, giúp các lập trình viên xây dựng các ứng dụng web một cách nhanh chóng và an toàn. Trong khóa học, tôi đã được học cách thiết kế và triển khai các dự án web từ cơ bản đến nâng cao, bao gồm quản lý cơ sở dữ liệu, xác thực người dùng, xử lý biểu mẫu, và triển khai ứng dụng lên server. Bên cạnh việc nâng cao kiến thức lập trình, khóa học còn giúp tôi phát triển tư duy logic, khả năng giải quyết vấn đề, và chuẩn bị cho các dự án thực tế trong sự nghiệp lập trình web của mình.
+Hãy khám phá Django cùng tôi😊👍
